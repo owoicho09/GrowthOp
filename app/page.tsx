@@ -136,7 +136,7 @@ export default function SaaSLandingPage() {
       {/* Hero Section */}
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-50 to-white">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl lg:text-7xl font-bold text-slate-900 leading-tight text-balance mb-6">
+          <h1 className="text-2xl lg:text-5xl font-bold text-slate-900 leading-tight text-balance mb-6">
             Stop Chasing Leads. <br />
             Start Getting 15–40+ Qualified Demos Monthly—Automatically.
           </h1>
@@ -218,7 +218,7 @@ export default function SaaSLandingPage() {
       {/* Engine Blocks */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl font-bold text-slate-900 text-center mb-16">
+          <h2 className="text-2xl font-bold text-slate-900 text-center mb-16">
             Three Proven Systems—Pick What Fits Your Stage
           </h2>
 
@@ -351,7 +351,7 @@ export default function SaaSLandingPage() {
       {/* How It Works */}
       <section id="how-it-works" className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-50">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-slate-900 text-center mb-16">
+          <h2 className="text-2xl font-bold text-slate-900 text-center mb-16">
             From Audit to Qualified Demos in 60 Days or Less
           </h2>
 
@@ -410,7 +410,7 @@ export default function SaaSLandingPage() {
       {/* Proof Section */}
       <section id="proof" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-5xl font-bold text-red-500 text-center mb-16">
+          <h2 className="text-2xl font-bold text-red-500 text-center mb-16">
             $2.9M Generated • 23 Inbound Demos/Month • 7-Week Sales Cycles
           </h2>
 
@@ -460,7 +460,7 @@ export default function SaaSLandingPage() {
       {/* ROI Calculator */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-50">
         <div className="max-w-2xl mx-auto">
-          <h2 className="text-4xl font-bold text-slate-900 text-center mb-12">
+          <h2 className="text-2xl font-bold text-slate-900 text-center mb-12">
             Calculate Your Potential Pipeline Value
           </h2>
 
@@ -557,7 +557,7 @@ export default function SaaSLandingPage() {
             Pipeline Promise
           </div>
 
-          <h2 className="text-3xl font-bold text-slate-900 mb-6">Our Pipeline Guarantee—No Fluff, No Loopholes</h2>
+          <h2 className="text-2xl font-bold text-slate-900 mb-6">Our Pipeline Guarantee—No Fluff, No Loopholes</h2>
 
           <p className="text-lg text-slate-700 mb-8">
             If we don't deliver 15 qualified conversations in your first 60 days (Hybrid or Outbound), we work for free
@@ -580,7 +580,7 @@ export default function SaaSLandingPage() {
       {/* FAQ Section */}
       <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-slate-900 text-center mb-12">Questions Founders Actually Ask</h2>
+          <h2 className="text-2xl font-bold text-slate-900 text-center mb-12">Questions Founders Actually Ask</h2>
 
           <Accordion type="single" collapsible className="space-y-4">
             {[
@@ -623,7 +623,7 @@ export default function SaaSLandingPage() {
       {/* Final CTA */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-red-500 to-red-600 text-white">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-5xl font-bold mb-4">Ready to Stop Chasing and Start Closing?</h2>
+          <h2 className="text-3xl font-bold mb-4">Ready to Stop Chasing and Start Closing?</h2>
 
           <p className="text-xl opacity-90 mb-2">
             We only accept 3 new founders per month to protect results quality. Book your slot before we're full for
